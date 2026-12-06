@@ -1,0 +1,14 @@
+* { box-sizing:border-box }
+html,body { margin:0; width:100%; height:100%; overflow:hidden; overscroll-behavior:none; background:#201425; color:#fff0d5; font:16px system-ui,sans-serif; touch-action:none; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none }
+#cabinet { position:fixed; inset:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); display:grid; place-items:center; container-type:size }
+#stage { position:relative; width:min(100cqw,177.77778cqh); aspect-ratio:16/9; max-height:100%; overflow:hidden }
+#canvas,canvas,#buttons { position:absolute; inset:0; width:100%; height:100%; image-rendering:pixelated }
+#buttons { pointer-events:none }
+button { pointer-events:auto; position:absolute; transform:translate(-50%,-50%); min-width:44px;min-height:44px; border:0; padding:0; background:transparent; cursor:pointer; touch-action:none; -webkit-tap-highlight-color:transparent }
+button:focus-visible { outline:2px solid #fff0d5; outline-offset:-3px }
+#loading,#rotate { position:fixed; inset:0; display:grid; align-content:center; justify-items:center; gap:16px; background:#321c38 }
+#loading[hidden],#rotate { display:none }
+#rotate { text-align:center; padding:24px; background:linear-gradient(#321c38df,#321c38ef),url('../assets/backgrounds/kingdom-far.png') center/auto 100%; color:#fff0d5 }
+#rotate i { width:96px; height:96px; background:url('../assets/characters/xiomicita.png') left top/576px 480px; image-rendering:pixelated }
+#rotate strong { color:#f4b9e2; font-size:1.5rem }
+@media (orientation:portrait) and (hover:none), (orientation:portrait) and (max-width:600px) { #rotate { display:grid } }

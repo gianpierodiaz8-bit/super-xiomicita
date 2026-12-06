@@ -1,0 +1,1517 @@
+{
+  "version": 1,
+  "viewport": [
+    480,
+    270
+  ],
+  "textures": {
+    "xiomicita": {
+      "type": "sheet",
+      "url": "assets/characters/xiomicita.png",
+      "width": 384,
+      "height": 320,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "count": 29,
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        23,
+        17,
+        22,
+        43
+      ]
+    },
+    "portraits": {
+      "type": "atlas",
+      "url": "assets/characters/portraits.png",
+      "width": 320,
+      "height": 169,
+      "atlas": "metadata/portraits.json",
+      "frames": [
+        "face-neutral",
+        "face-happy",
+        "face-surprised",
+        "face-annoyed",
+        "hud-portrait",
+        "menu-hero",
+        "victory-hero",
+        "post-run"
+      ]
+    },
+    "don-maki": {
+      "type": "sheet",
+      "url": "assets/boss/don-maki.png",
+      "width": 768,
+      "height": 96,
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "count": 8,
+      "origin": [
+        0.5,
+        0.96875
+      ],
+      "hitbox": [
+        23,
+        22,
+        49,
+        71
+      ]
+    },
+    "mutant": {
+      "type": "sheet",
+      "url": "assets/enemies/mutant.png",
+      "width": 240,
+      "height": 48,
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "count": 5,
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "tempura": {
+      "type": "sheet",
+      "url": "assets/enemies/tempura.png",
+      "width": 240,
+      "height": 48,
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "count": 5,
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "nigiri": {
+      "type": "sheet",
+      "url": "assets/enemies/nigiri.png",
+      "width": 240,
+      "height": 48,
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "count": 5,
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "wasabi": {
+      "type": "sheet",
+      "url": "assets/enemies/wasabi.png",
+      "width": 240,
+      "height": 48,
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "count": 5,
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "giant-roll": {
+      "type": "sheet",
+      "url": "assets/projectiles/giant-roll.png",
+      "width": 64,
+      "height": 64,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "count": 1,
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        12,
+        12,
+        40,
+        40
+      ],
+      "rotationDegreesPerSecond": 210
+    },
+    "rice": {
+      "type": "sheet",
+      "url": "assets/projectiles/rice.png",
+      "width": 64,
+      "height": 32,
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "count": 2,
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        6,
+        6,
+        20,
+        20
+      ]
+    },
+    "hot-sauce": {
+      "type": "sheet",
+      "url": "assets/projectiles/hot-sauce.png",
+      "width": 80,
+      "height": 40,
+      "frameWidth": 40,
+      "frameHeight": 40,
+      "count": 2,
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        8,
+        8,
+        24,
+        24
+      ]
+    },
+    "maki-token": {
+      "type": "sheet",
+      "url": "assets/collectibles/maki-token.png",
+      "width": 112,
+      "height": 28,
+      "frameWidth": 28,
+      "frameHeight": 28,
+      "count": 4,
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        5,
+        5,
+        18,
+        18
+      ]
+    },
+    "turbo": {
+      "type": "sheet",
+      "url": "assets/powerups/turbo.png",
+      "width": 64,
+      "height": 32,
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "count": 2,
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        6,
+        6,
+        20,
+        20
+      ]
+    },
+    "extra-life": {
+      "type": "sheet",
+      "url": "assets/powerups/extra-life.png",
+      "width": 32,
+      "height": 32,
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "count": 1,
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        6,
+        6,
+        20,
+        20
+      ]
+    },
+    "star-maki": {
+      "type": "sheet",
+      "url": "assets/powerups/star-maki.png",
+      "width": 32,
+      "height": 32,
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "count": 1,
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        6,
+        6,
+        20,
+        20
+      ]
+    },
+    "surprise-box": {
+      "type": "sheet",
+      "url": "assets/powerups/surprise-box.png",
+      "width": 128,
+      "height": 32,
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "count": 4,
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        2,
+        2,
+        28,
+        28
+      ]
+    },
+    "kingdom-tiles": {
+      "type": "sheet",
+      "url": "assets/tilesets/kingdom-tiles.png",
+      "width": 256,
+      "height": 96,
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "count": 23,
+      "origin": [
+        0,
+        0
+      ],
+      "hitbox": null,
+      "tiles": {
+        "edges-0": 0,
+        "edges-1": 1,
+        "edges-2": 2,
+        "edges-3": 3,
+        "edges-4": 4,
+        "edges-5": 5,
+        "edges-6": 6,
+        "edges-7": 7,
+        "edges-8": 8,
+        "edges-9": 9,
+        "edges-10": 10,
+        "edges-11": 11,
+        "edges-12": 12,
+        "edges-13": 13,
+        "edges-14": 14,
+        "edges-15": 15,
+        "inner-0": 16,
+        "inner-1": 17,
+        "inner-2": 18,
+        "inner-3": 19,
+        "platform": 20,
+        "moving": 21,
+        "narrow": 22
+      }
+    },
+    "factory-tiles": {
+      "type": "sheet",
+      "url": "assets/tilesets/factory-tiles.png",
+      "width": 256,
+      "height": 128,
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "count": 27,
+      "origin": [
+        0,
+        0
+      ],
+      "hitbox": null,
+      "tiles": {
+        "edges-0": 0,
+        "edges-1": 1,
+        "edges-2": 2,
+        "edges-3": 3,
+        "edges-4": 4,
+        "edges-5": 5,
+        "edges-6": 6,
+        "edges-7": 7,
+        "edges-8": 8,
+        "edges-9": 9,
+        "edges-10": 10,
+        "edges-11": 11,
+        "edges-12": 12,
+        "edges-13": 13,
+        "edges-14": 14,
+        "edges-15": 15,
+        "inner-0": 16,
+        "inner-1": 17,
+        "inner-2": 18,
+        "inner-3": 19,
+        "platform": 20,
+        "moving": 21,
+        "narrow": 22,
+        "liquid-0": 23,
+        "liquid-1": 24,
+        "liquid-2": 25,
+        "liquid-3": 26
+      }
+    },
+    "kitchen-tiles": {
+      "type": "sheet",
+      "url": "assets/tilesets/kitchen-tiles.png",
+      "width": 256,
+      "height": 96,
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "count": 23,
+      "origin": [
+        0,
+        0
+      ],
+      "hitbox": null,
+      "tiles": {
+        "edges-0": 0,
+        "edges-1": 1,
+        "edges-2": 2,
+        "edges-3": 3,
+        "edges-4": 4,
+        "edges-5": 5,
+        "edges-6": 6,
+        "edges-7": 7,
+        "edges-8": 8,
+        "edges-9": 9,
+        "edges-10": 10,
+        "edges-11": 11,
+        "edges-12": 12,
+        "edges-13": 13,
+        "edges-14": 14,
+        "edges-15": 15,
+        "inner-0": 16,
+        "inner-1": 17,
+        "inner-2": 18,
+        "inner-3": 19,
+        "platform": 20,
+        "moving": 21,
+        "narrow": 22
+      }
+    },
+    "escape-tiles": {
+      "type": "sheet",
+      "url": "assets/tilesets/escape-tiles.png",
+      "width": 256,
+      "height": 128,
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "count": 25,
+      "origin": [
+        0,
+        0
+      ],
+      "hitbox": null,
+      "tiles": {
+        "edges-0": 0,
+        "edges-1": 1,
+        "edges-2": 2,
+        "edges-3": 3,
+        "edges-4": 4,
+        "edges-5": 5,
+        "edges-6": 6,
+        "edges-7": 7,
+        "edges-8": 8,
+        "edges-9": 9,
+        "edges-10": 10,
+        "edges-11": 11,
+        "edges-12": 12,
+        "edges-13": 13,
+        "edges-14": 14,
+        "edges-15": 15,
+        "inner-0": 16,
+        "inner-1": 17,
+        "inner-2": 18,
+        "inner-3": 19,
+        "platform": 20,
+        "moving": 21,
+        "narrow": 22,
+        "cut-stone": 23,
+        "rope-bridge": 24
+      }
+    },
+    "world-props": {
+      "type": "atlas",
+      "url": "assets/tilesets/world-props.png",
+      "width": 320,
+      "height": 265,
+      "atlas": "metadata/world-props.json",
+      "frames": [
+        "garden-lantern",
+        "wasabi-vat",
+        "exit-sign",
+        "kitchen-crate",
+        "maki-tray",
+        "ladder",
+        "valve-switch",
+        "valve-open",
+        "overhead-pipe",
+        "pendant",
+        "iron-crate",
+        "flower-bed",
+        "torii-goal",
+        "pier-post",
+        "final-gate"
+      ]
+    },
+    "kingdom-far": {
+      "type": "image",
+      "url": "assets/backgrounds/kingdom-far.png",
+      "width": 1920,
+      "height": 270
+    },
+    "kingdom-near": {
+      "type": "image",
+      "url": "assets/backgrounds/kingdom-near.png",
+      "width": 480,
+      "height": 270
+    },
+    "factory-far": {
+      "type": "image",
+      "url": "assets/backgrounds/factory-far.png",
+      "width": 1920,
+      "height": 270
+    },
+    "factory-near": {
+      "type": "image",
+      "url": "assets/backgrounds/factory-near.png",
+      "width": 480,
+      "height": 270
+    },
+    "kitchen-far": {
+      "type": "image",
+      "url": "assets/backgrounds/kitchen-far.png",
+      "width": 1920,
+      "height": 270
+    },
+    "kitchen-near": {
+      "type": "image",
+      "url": "assets/backgrounds/kitchen-near.png",
+      "width": 480,
+      "height": 270
+    },
+    "escape-far": {
+      "type": "image",
+      "url": "assets/backgrounds/escape-far.png",
+      "width": 1920,
+      "height": 270
+    },
+    "escape-near": {
+      "type": "image",
+      "url": "assets/backgrounds/escape-near.png",
+      "width": 480,
+      "height": 270
+    },
+    "interface": {
+      "type": "atlas",
+      "url": "assets/ui/interface.png",
+      "width": 384,
+      "height": 451,
+      "atlas": "metadata/interface.json",
+      "frames": [
+        "title-lockup",
+        "subtitle",
+        "title",
+        "play",
+        "play-down",
+        "instructions",
+        "instructions-down",
+        "credits",
+        "credits-down",
+        "left",
+        "left-down",
+        "right",
+        "right-down",
+        "jump",
+        "jump-down",
+        "up",
+        "up-down",
+        "down",
+        "down-down",
+        "pause",
+        "pause-down",
+        "level-panel",
+        "boss-track",
+        "result-panel",
+        "speech",
+        "token-panel",
+        "boss-fill",
+        "heart-full",
+        "heart-empty"
+      ]
+    },
+    "maki-font": {
+      "type": "font",
+      "url": "assets/fonts/maki-font.png",
+      "width": 128,
+      "height": 84,
+      "xml": "assets/fonts/maki-font.xml"
+    }
+  },
+  "animations": {
+    "x-idle": {
+      "texture": "xiomicita",
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 5,
+      "repeat": -1,
+      "size": [
+        64,
+        64
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        23,
+        17,
+        22,
+        43
+      ]
+    },
+    "x-walk": {
+      "texture": "xiomicita",
+      "frames": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 9,
+      "repeat": -1,
+      "size": [
+        64,
+        64
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        23,
+        17,
+        22,
+        43
+      ]
+    },
+    "x-run": {
+      "texture": "xiomicita",
+      "frames": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 12,
+      "repeat": -1,
+      "size": [
+        64,
+        64
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        23,
+        17,
+        22,
+        43
+      ]
+    },
+    "x-jump": {
+      "texture": "xiomicita",
+      "frames": [
+        12,
+        13
+      ],
+      "fps": 10,
+      "repeat": 0,
+      "size": [
+        64,
+        64
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        23,
+        17,
+        22,
+        43
+      ]
+    },
+    "x-fall": {
+      "texture": "xiomicita",
+      "frames": [
+        14,
+        15
+      ],
+      "fps": 8,
+      "repeat": -1,
+      "size": [
+        64,
+        64
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        23,
+        17,
+        22,
+        43
+      ]
+    },
+    "x-land": {
+      "texture": "xiomicita",
+      "frames": [
+        16,
+        17,
+        18
+      ],
+      "fps": 12,
+      "repeat": 0,
+      "size": [
+        64,
+        64
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        23,
+        17,
+        22,
+        43
+      ]
+    },
+    "x-climb": {
+      "texture": "xiomicita",
+      "frames": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "fps": 8,
+      "repeat": -1,
+      "size": [
+        64,
+        64
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        23,
+        17,
+        22,
+        43
+      ]
+    },
+    "x-hurt": {
+      "texture": "xiomicita",
+      "frames": [
+        23,
+        24,
+        25
+      ],
+      "fps": 10,
+      "repeat": 0,
+      "size": [
+        64,
+        64
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        23,
+        17,
+        22,
+        43
+      ]
+    },
+    "x-celebrate": {
+      "texture": "xiomicita",
+      "frames": [
+        26,
+        27,
+        28
+      ],
+      "fps": 8,
+      "repeat": -1,
+      "size": [
+        64,
+        64
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        23,
+        17,
+        22,
+        43
+      ]
+    },
+    "don-idle": {
+      "texture": "don-maki",
+      "frames": [
+        0,
+        1
+      ],
+      "fps": 3,
+      "repeat": -1,
+      "size": [
+        96,
+        96
+      ],
+      "origin": [
+        0.5,
+        0.96875
+      ],
+      "hitbox": [
+        23,
+        22,
+        49,
+        71
+      ]
+    },
+    "don-windup": {
+      "texture": "don-maki",
+      "frames": [
+        2,
+        3
+      ],
+      "fps": 6,
+      "repeat": 0,
+      "size": [
+        96,
+        96
+      ],
+      "origin": [
+        0.5,
+        0.96875
+      ],
+      "hitbox": [
+        23,
+        22,
+        49,
+        71
+      ]
+    },
+    "don-throw": {
+      "texture": "don-maki",
+      "frames": [
+        4
+      ],
+      "fps": 10,
+      "repeat": 0,
+      "size": [
+        96,
+        96
+      ],
+      "origin": [
+        0.5,
+        0.96875
+      ],
+      "hitbox": [
+        23,
+        22,
+        49,
+        71
+      ]
+    },
+    "don-recover": {
+      "texture": "don-maki",
+      "frames": [
+        4,
+        2,
+        1
+      ],
+      "fps": 8,
+      "repeat": 0,
+      "size": [
+        96,
+        96
+      ],
+      "origin": [
+        0.5,
+        0.96875
+      ],
+      "hitbox": [
+        23,
+        22,
+        49,
+        71
+      ]
+    },
+    "don-angry": {
+      "texture": "don-maki",
+      "frames": [
+        5,
+        6
+      ],
+      "fps": 6,
+      "repeat": 0,
+      "size": [
+        96,
+        96
+      ],
+      "origin": [
+        0.5,
+        0.96875
+      ],
+      "hitbox": [
+        23,
+        22,
+        49,
+        71
+      ]
+    },
+    "don-defeat": {
+      "texture": "don-maki",
+      "frames": [
+        6,
+        7
+      ],
+      "fps": 5,
+      "repeat": 0,
+      "size": [
+        96,
+        96
+      ],
+      "origin": [
+        0.5,
+        0.96875
+      ],
+      "hitbox": [
+        23,
+        22,
+        49,
+        71
+      ]
+    },
+    "mutant-idle": {
+      "texture": "mutant",
+      "frames": [
+        0
+      ],
+      "fps": 1,
+      "repeat": -1,
+      "size": [
+        48,
+        48
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "mutant-patrol": {
+      "texture": "mutant",
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 7,
+      "repeat": -1,
+      "size": [
+        48,
+        48
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "mutant-defeat": {
+      "texture": "mutant",
+      "frames": [
+        4
+      ],
+      "fps": 1,
+      "repeat": 0,
+      "size": [
+        48,
+        48
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "tempura-idle": {
+      "texture": "tempura",
+      "frames": [
+        0
+      ],
+      "fps": 1,
+      "repeat": -1,
+      "size": [
+        48,
+        48
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "tempura-patrol": {
+      "texture": "tempura",
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 7,
+      "repeat": -1,
+      "size": [
+        48,
+        48
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "tempura-defeat": {
+      "texture": "tempura",
+      "frames": [
+        4
+      ],
+      "fps": 1,
+      "repeat": 0,
+      "size": [
+        48,
+        48
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "nigiri-idle": {
+      "texture": "nigiri",
+      "frames": [
+        0
+      ],
+      "fps": 1,
+      "repeat": -1,
+      "size": [
+        48,
+        48
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "nigiri-patrol": {
+      "texture": "nigiri",
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 7,
+      "repeat": -1,
+      "size": [
+        48,
+        48
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "nigiri-defeat": {
+      "texture": "nigiri",
+      "frames": [
+        4
+      ],
+      "fps": 1,
+      "repeat": 0,
+      "size": [
+        48,
+        48
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "wasabi-idle": {
+      "texture": "wasabi",
+      "frames": [
+        0
+      ],
+      "fps": 1,
+      "repeat": -1,
+      "size": [
+        48,
+        48
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "wasabi-patrol": {
+      "texture": "wasabi",
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 7,
+      "repeat": -1,
+      "size": [
+        48,
+        48
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "wasabi-defeat": {
+      "texture": "wasabi",
+      "frames": [
+        4
+      ],
+      "fps": 1,
+      "repeat": 0,
+      "size": [
+        48,
+        48
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "wasabi-hop": {
+      "texture": "wasabi",
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 9,
+      "repeat": 0,
+      "size": [
+        48,
+        48
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        6,
+        12,
+        36,
+        33
+      ]
+    },
+    "giant-roll": {
+      "texture": "giant-roll",
+      "frames": [
+        0
+      ],
+      "fps": 7,
+      "repeat": -1,
+      "size": [
+        64,
+        64
+      ],
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        12,
+        12,
+        40,
+        40
+      ]
+    },
+    "rice": {
+      "texture": "rice",
+      "frames": [
+        0,
+        1
+      ],
+      "fps": 7,
+      "repeat": -1,
+      "size": [
+        32,
+        32
+      ],
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        6,
+        6,
+        20,
+        20
+      ]
+    },
+    "hot-sauce": {
+      "texture": "hot-sauce",
+      "frames": [
+        0,
+        1
+      ],
+      "fps": 7,
+      "repeat": -1,
+      "size": [
+        40,
+        40
+      ],
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        8,
+        8,
+        24,
+        24
+      ]
+    },
+    "maki-token": {
+      "texture": "maki-token",
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 7,
+      "repeat": -1,
+      "size": [
+        28,
+        28
+      ],
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        5,
+        5,
+        18,
+        18
+      ]
+    },
+    "turbo": {
+      "texture": "turbo",
+      "frames": [
+        0,
+        1
+      ],
+      "fps": 7,
+      "repeat": -1,
+      "size": [
+        32,
+        32
+      ],
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        6,
+        6,
+        20,
+        20
+      ]
+    },
+    "extra-life": {
+      "texture": "extra-life",
+      "frames": [
+        0
+      ],
+      "fps": 7,
+      "repeat": -1,
+      "size": [
+        32,
+        32
+      ],
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        6,
+        6,
+        20,
+        20
+      ]
+    },
+    "star-maki": {
+      "texture": "star-maki",
+      "frames": [
+        0
+      ],
+      "fps": 7,
+      "repeat": -1,
+      "size": [
+        32,
+        32
+      ],
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "hitbox": [
+        6,
+        6,
+        20,
+        20
+      ]
+    },
+    "box-closed": {
+      "texture": "surprise-box",
+      "frames": [
+        0
+      ],
+      "fps": 1,
+      "repeat": -1,
+      "size": [
+        32,
+        32
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        2,
+        2,
+        28,
+        28
+      ]
+    },
+    "box-activate": {
+      "texture": "surprise-box",
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "fps": 9,
+      "repeat": 0,
+      "size": [
+        32,
+        32
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        2,
+        2,
+        28,
+        28
+      ]
+    },
+    "box-used": {
+      "texture": "surprise-box",
+      "frames": [
+        3
+      ],
+      "fps": 1,
+      "repeat": 0,
+      "size": [
+        32,
+        32
+      ],
+      "origin": [
+        0.5,
+        0.9375
+      ],
+      "hitbox": [
+        2,
+        2,
+        28,
+        28
+      ]
+    },
+    "wasabi-liquid": {
+      "texture": "factory-tiles",
+      "frames": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "fps": 6,
+      "repeat": -1,
+      "size": [
+        32,
+        32
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "hitbox": null
+    }
+  },
+  "scenes": {
+    "kingdom": {
+      "far": "kingdom-far",
+      "near": "kingdom-near",
+      "scroll": [
+        0.12,
+        0.4
+      ],
+      "tile": "kingdom-tiles"
+    },
+    "factory": {
+      "far": "factory-far",
+      "near": "factory-near",
+      "scroll": [
+        0.12,
+        0.4
+      ],
+      "tile": "factory-tiles"
+    },
+    "kitchen": {
+      "far": "kitchen-far",
+      "near": "kitchen-near",
+      "scroll": [
+        0.12,
+        0.4
+      ],
+      "tile": "kitchen-tiles"
+    },
+    "escape": {
+      "far": "escape-far",
+      "near": "escape-near",
+      "scroll": [
+        0.12,
+        0.4
+      ],
+      "tile": "escape-tiles"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "SUPER XIOMICITA",
+  "subtitle": "MAKI ESCAPE",
+  "menu": [
+    "JUGAR",
+    "INSTRUCCIONES",
+    "CRÉDITOS"
+  ],
+  "stages": [
+    "Reino de los Makis",
+    "Fábrica del Wasabi",
+    "Don Maki",
+    "La Gran Fuga"
+  ],
+  "victory": [
+    "¡JUEGO COMPLETADO!",
+    "XIOMICITA ES LIBRE",
+    "Has derrotado a Don Maki y escapado del Reino de los Makis.",
+    "Logro desbloqueado: Desempleada legendaria.",
+    "Probabilidad de volver a comer makis: 0%.",
+    "Supervivencia completada con éxito."
+  ],
+  "post": "«Xiomicita, ¿puedes cubrir el turno de mañana?».",
+  "end": "Fin del videojuego.",
+  "hints": [
+    "Golpea las cajas desde abajo",
+    "Cruza el wasabi en las plataformas",
+    "Sube las escaleras y toca la válvula",
+    "Esquiva las cajas y busca la salida"
+  ],
+  "instructions": "Muévete con las flechas o A y D.\nEspacio, W o arriba para saltar.\nMantén el salto para llegar más alto.\nPisa rivales y golpea cajas desde abajo.\nEn la torre, sube o baja con W/S o flechas.\nEn móvil, usa ambos pulgares.",
+  "credits": "Super Xiomicita — Maki Escape\nArte y personajes del proyecto.\nMotor de juego Phaser 3.90.\nEfectos originales de sonido arcade."
+}
